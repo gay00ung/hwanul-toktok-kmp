@@ -192,7 +192,7 @@ android {
 
 dependencies {
     debugImplementation(compose.uiTooling)
-    debugImplementation("androidx.compose.ui:ui-test-manifest:1.9.4")
+    debugImplementation("androidx.compose.ui:ui-test-manifest:1.13.1")
 }
 
 val verifyAdsDisabled by tasks.registering(Exec::class) {
