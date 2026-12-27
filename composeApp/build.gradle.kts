@@ -45,7 +45,7 @@ kotlin {
                 implementation(libs.kotlinx.coroutines.test)
                 implementation(libs.androidx.testExt.junit)
                 implementation(libs.androidx.test.runner)
-                implementation("androidx.compose.ui:ui-test-junit4-android:1.9.4")
+                implementation("androidx.compose.ui:ui-test-junit4-android:1.13.1")
             }
         }
         val iosX64Main by getting
